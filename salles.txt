@@ -1,0 +1,6 @@
+1|Petite salle|6|20.00|Tableau blanc, Wi-Fi
+2|Salle de reunion|12|35.00|Ecran, Wi-Fi, Tableau blanc
+3|Grande salle|25|55.00|Projecteur, Ecran, Wi-Fi
+4|Salle A|50|10.00|WIFI DATASHOW
+5|Salle B|50|10.00|WIFI DATASHOW
+6|Salle de conferences|120|50.00|Wifi,Datashow,3 climatiseurs
